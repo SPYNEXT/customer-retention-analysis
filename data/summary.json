@@ -1,0 +1,13 @@
+{
+  "customers": 800,
+  "churned": 178,
+  "churn_rate_pct": 22.25,
+  "retention_rate_pct": 77.75,
+  "monthly_revenue_ngn": 8943000,
+  "churn_by_plan_pct": {
+    "Basic": 27.17,
+    "Standard": 24.91,
+    "Premium": 14.29
+  },
+  "avg_tenure_months": 18.0
+}
